@@ -1,0 +1,34 @@
+Git & Git Hub Introduction:
+
+Git: (system install application)
+
+         -code tracker
+         -version control tool
+         -old working code is accesible easily
+         -copy in system and online as well.
+         -can create multiple batches.
+         -branch - webkata example like( testing,production,users etc..)
+         After working on webkata you can merge or combine.
+
+
+Git Hub: (website)
+
+        -Collaborative environment.
+        -Code sharing.
+        -Conflicts solving.
+
+
+https://github.com/PugazharasanC/git-and-github
+
+
+
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Mukeshmech20/FSD-Demo-Day-7.git
+git push -u origin main
+
+Note:
+-git intialization
+-git status
