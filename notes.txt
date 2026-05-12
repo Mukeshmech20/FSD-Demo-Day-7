@@ -31,4 +31,4 @@ git push -u origin main
 
 Note:
 -git intialization
--git status
+-git status - you can observe the changes which need to be done.
